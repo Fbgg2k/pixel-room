@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090d18" />
+    <title>Felipe's Pixel Room</title>
+  </head>
+  <body>
+    <main id="start-screen" class="start-screen">
+      <section class="start-card">
+        <span class="coffee" aria-hidden="true">☕</span>
+        <h1>Felipe's <span>Pixel Room</span></h1>
+        <p>Explore o quarto, encontre objetos pessoais e descubra um pouco mais sobre meu trabalho e meus interesses.</p>
+        <button id="start-button" class="primary-button" type="button">Entrar no quarto</button>
+        <div class="controls" aria-label="Controles"><span>WASD / Setas</span><span>E para interagir</span></div>
+      </section>
+    </main>
+    <main id="game-shell" class="game-shell">
+      <a class="back-button" href="https://fbgg2k.github.io/" rel="noreferrer">← Portfólio</a>
+      <div id="app"></div>
+      <div id="interaction-prompt" class="interaction-prompt" aria-live="polite"></div>
+      <aside id="dialog" class="dialog" role="dialog" aria-modal="true"></aside>
+      <div class="mobile-controls" aria-label="Controles mobile">
+        <div class="d-pad">
+          <button type="button" data-direction="up" aria-label="Mover para cima">▲</button>
+          <button type="button" data-direction="left" aria-label="Mover para esquerda">◀</button>
+          <button type="button" data-direction="down" aria-label="Mover para baixo">▼</button>
+          <button type="button" data-direction="right" aria-label="Mover para direita">▶</button>
+        </div>
+        <button id="mobile-interact" type="button" aria-label="Interagir">E</button>
+      </div>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
